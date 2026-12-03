@@ -5,10 +5,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const REVIEW =
-  "One star. Nine tiny humans live in his laptop; he talks to them all day, but I sit on them once and I'm 'unprofessional.'";
+  "One star. He talks to nine tiny laptop humans all day, but I sit on one and suddenly I'm 'unprofessional.'";
 
 const MAX_CHARS = 130;
-const MAX_WORDS = 24; // "roughly 20 words"
+const MAX_WORDS = 21; // "roughly 20 words"
 
 function checkGate(text: string): void {
   const chars = [...text].length;
